@@ -54,13 +54,15 @@ namespace apiRESTCensoTADS.Controllers
             }
 
             // Validar la posicion e insertar datos
-            if (posicion >= 0 && posicion <= 4)
+            if (posicion >= 0 && posicion <= objCenso.Length)
             {
                 objCenso[posicion].id = modelo.id;
                 objCenso[posicion].curp = modelo.curp;
                 objCenso[posicion].nombre = modelo.nombre;
-                objCenso[posicion].apellidoPaterno =
-                                    modelo.apellidoPaterno;
+                objCenso[posicion].apellidoPaterno = modelo.apellidoPaterno;
+                objCenso[posicion].apellidoMaterno = modelo.apellidoMaterno;
+                objCenso[posicion].direccion = modelo.direccion;
+                objCenso[posicion].actividadEconomica = modelo.actividadEconomica;
                 ban = "1";
             }
             else
@@ -77,13 +79,15 @@ namespace apiRESTCensoTADS.Controllers
 
             if (objCenso != null)
             {
-                if (posicion >= 0 && posicion <= 4)
+                if (posicion >= 0 && posicion <= objCenso.Length)
                 {
                     objCenso[posicion].id = modelo.id;
                     objCenso[posicion].curp = modelo.curp;
                     objCenso[posicion].nombre = modelo.nombre;
-                    objCenso[posicion].apellidoPaterno =
-                                                modelo.apellidoPaterno;
+                    objCenso[posicion].apellidoPaterno = modelo.apellidoPaterno;
+                    objCenso[posicion].apellidoMaterno = modelo.apellidoMaterno;
+                    objCenso[posicion].direccion = modelo.direccion;
+                    objCenso[posicion].actividadEconomica = modelo.actividadEconomica;
                     ban = "1";
                 }
                 else
@@ -105,12 +109,16 @@ namespace apiRESTCensoTADS.Controllers
 
             if (objCenso != null)
             {
-                if (posicion >= 0 && posicion <= 4)
+                if (posicion >= 0 && posicion <= objCenso.Length)
                 {
                     objCenso[posicion].id = 0;
                     objCenso[posicion].curp = null;
                     objCenso[posicion].nombre = null;
                     objCenso[posicion].apellidoPaterno = null;
+                    objCenso[posicion].apellidoMaterno = null;
+                    objCenso[posicion].direccion = null;
+                    objCenso[posicion].actividadEconomica = null;
+
                     ban = "1";
                 }
                 else
